@@ -6,7 +6,7 @@ result = crm_agent.invoke(
 
     {
 
-        "message:
+        "message":
         "I met Dr Sharma today. Log this interaction.",
 
 
