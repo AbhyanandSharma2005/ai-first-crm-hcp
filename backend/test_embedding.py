@@ -4,7 +4,7 @@ from dotenv import load_dotenv
 
 load_dotenv()
 
-emb = GoogleGenerativeAIEmbeddings(
+em = GoogleGenerativeAIEmbeddings(
     model="models/gemini-embedding-001",
     google_api_key=os.getenv("GOOGLE_API_KEY"),
 )
