@@ -460,7 +460,7 @@ class EditInteractionRequest(BaseModel):
     )
 
     model_config = ConfigDict(
-        json_schema_extra={
+        json_schema_extra=
             "example": {
                 "interaction_id": 15,
                 "summary": "Doctor requested the latest brochure.",
